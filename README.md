@@ -17,11 +17,13 @@
 | 기능 | 내용 |
 |---|---|
 | 유튜브 | 영상 고르기, 재생·멈춤, 소리 크게·작게, 검색 (건너뛸 수 있는 광고는 자동으로 넘김) |
-| 카카오톡 | 가족 대화방 열기, 한글·영어·숫자 자판, 자주 쓰는 말 보내기, 지난 대화 넘겨 보기 |
+| 카카오톡 | 가족 대화방 열기, 자주 쓰는 말 보내기, 지난 대화 넘겨 보기 |
+| 자판 | 한글·영어·숫자·특수문자 자판 (화면 언어와 상관없이 모두 사용) |
 | 즐겨찾기 | 자주 가는 사이트·프로그램 열기, 글자 크기 조절, 위아래 넘기기 |
 | 의사소통 | Optikey 열기, 큰 [메뉴로] 버튼으로 돌아오기 |
 | 호출 벨 | "딩동댕" + 말 읽어 주기로 보호자 부르기 (말은 가족이 바꿀 수 있음) |
 | 잠시 쉬기 | 화면을 봐도 아무것도 눌리지 않게 잠그기 |
+| **보호자용 잠시 내리기** | 설정 화면의 [잠시 내리기] 또는 **Ctrl + Alt + I** 로 화면을 내리고, 위쪽의 [아이리스 다시 열기] 또는 같은 단축키로 돌아오기 |
 
 화면 언어는 Windows 표시 언어를 따라갑니다 (표시 언어가 한국어면 한국어, 그 밖에는 영어).
 
@@ -71,11 +73,13 @@ The screen language follows the Windows display language: Korean if it is Korean
 | Feature | What it does |
 |---|---|
 | YouTube | Pick videos, play/pause, volume, search (skippable ads are skipped automatically) |
-| KakaoTalk | Open family chats, Korean/English/number keyboards, quick phrases, scroll through earlier messages |
+| KakaoTalk | Open family chats, quick phrases, scroll through earlier messages |
+| Keyboard | Korean, English, number and symbol keyboards (all available whatever the screen language) |
 | Favorites | Open favorite sites and programs, text size, scrolling |
 | Talk | Open Optikey, return with a large [Menu] button |
 | Call bell | Chime plus a spoken message to call a caregiver (the messages can be changed) |
 | Rest | Lock the screen so looking at it presses nothing |
+| **Caregiver minimize** | Hide the screen with [Minimize] in Settings or **Ctrl + Alt + I**; bring it back with [Open Iris again] at the top or the same shortcut |
 
 **You need:** a Windows 10 or 11 PC and a **Tobii Eye Tracker 5** (a bar attached under the monitor that reads where you are looking), with Tobii Experience installed and calibrated for the user's eyes.
 
