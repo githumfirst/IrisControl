@@ -89,7 +89,7 @@ The screen language follows the Windows display language: Korean if it is Korean
 
 **Install:** unzip `IrisControl.zip` → double-click **`install.cmd`** → if "Windows protected your PC" appears, **[More info] → [Run anyway]** → **[Yes]** → "Installation complete!". To remove it, run `uninstall.cmd`. Iris **starts automatically when the PC starts** (on by default since 1.2.5); to turn this off, uncheck it at the top of Settings ("When the PC starts") and press [Save].
 
-**Terms:** **free for individuals and families**; organizations that charge their users for services (hospitals, nursing homes, etc.): 29,900 KRW per month per organization; non-profits or cases of real need: free on request. See [LICENSE-en.md](LICENSE-en.md).
+**Terms:** **free for individuals and families**; organizations that charge their users for services (hospitals, nursing homes, etc.): $30 per month per organization; non-profits or cases of real need: free on request. See [LICENSE-en.md](LICENSE-en.md).
 
 > This program is not a medical device, and the call bell does not replace a hospital nurse-call or emergency call system.
 

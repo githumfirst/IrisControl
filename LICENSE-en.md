@@ -16,7 +16,7 @@ By installing or using the Program, you agree to these terms.
 Hospitals, care hospitals, nursing homes, rehabilitation centers, home care or rehabilitation businesses, and other
 **organizations or businesses that charge their users for services** and use the Program in those services.
 
-- Fee: 29,900 KRW per month per organization (subscription)
+- Fee: $30 (USD) per month per organization (subscription)
 - Before use, send the organization name and the number of PCs to the contact below. We will reply with payment details and a confirmation of use.
 
 ## 3. Not allowed
