@@ -1,4 +1,6 @@
-# 아이리스 눈 조작 (IrisControl)
+﻿# 아이리스 눈 조작 (IrisControl)
+
+*[English below](#english)*
 
 손이나 몸을 마음대로 움직이기 어려운 분이 **눈으로 PC를 혼자 쓰실 수 있게** 만든 Windows 프로그램입니다.
 화면의 큰 버튼을 잠깐 바라보면 그 버튼이 눌립니다.
@@ -20,6 +22,8 @@
 | 의사소통 | Optikey 열기, 큰 [메뉴로] 버튼으로 돌아오기 |
 | 호출 벨 | "딩동댕" + 말 읽어 주기로 보호자 부르기 (말은 가족이 바꿀 수 있음) |
 | 잠시 쉬기 | 화면을 봐도 아무것도 눌리지 않게 잠그기 |
+
+화면 언어는 Windows 언어를 따라갑니다 (한국어 Windows는 한국어, 그 밖에는 영어).
 
 ## 준비물
 
@@ -53,3 +57,32 @@
 ## 문의
 
 WeListenToCustomer@gmail.com — 문제가 생기면 설정 화면의 [로그 폴더 열기]에서 그날 날짜 파일을 붙여 보내 주세요.
+
+---
+
+## English
+
+**Iris Eye Control** is a Windows program that lets people who cannot freely move their hands or body **use a PC on their own with their eyes**.
+Look at a large button on the screen for a moment, and it is pressed.
+The screen language follows Windows: Korean on Korean Windows, English otherwise.
+
+**[Download IrisControl.zip (latest)](https://github.com/githumfirst/IrisControl/releases/latest/download/IrisControl.zip)**
+
+| Feature | What it does |
+|---|---|
+| YouTube | Pick videos, play/pause, volume, search (skippable ads are skipped automatically) |
+| KakaoTalk | Open family chats, Korean/English/number keyboards, quick phrases, scroll through earlier messages |
+| Favorites | Open favorite sites and programs, text size, scrolling |
+| Talk | Open Optikey, return with a large [Menu] button |
+| Call bell | Chime plus a spoken message to call a caregiver (the messages can be changed) |
+| Rest | Lock the screen so looking at it presses nothing |
+
+**You need:** a Windows 10 or 11 PC and a **Tobii Eye Tracker 5** (a bar attached under the monitor that reads where you are looking), with Tobii Experience installed and calibrated for the user's eyes.
+
+**Install:** unzip `IrisControl.zip` → double-click **`install.cmd`** → if "Windows protected your PC" appears, **[More info] → [Run anyway]** → **[Yes]** → "Installation complete!". To remove it, run `uninstall.cmd`.
+
+**Terms:** **free for individuals and families**; organizations that charge their users for services (hospitals, nursing homes, etc.): 29,900 KRW per month per organization; non-profits or cases of real need: free on request. See [LICENSE-en.md](LICENSE-en.md).
+
+> This program is not a medical device, and the call bell does not replace a hospital nurse-call or emergency call system.
+
+**Contact:** WeListenToCustomer@gmail.com
