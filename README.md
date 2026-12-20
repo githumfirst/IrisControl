@@ -23,7 +23,8 @@
 | 의사소통 | Optikey 열기, 큰 [메뉴로] 버튼으로 돌아오기 |
 | 호출 벨 | "딩동댕" + 말 읽어 주기로 보호자 부르기 (말은 가족이 바꿀 수 있음) |
 | 잠시 쉬기 | 화면을 봐도 아무것도 눌리지 않게 잠그기 |
-| **보호자용 잠시 내리기** | 설정 화면의 [잠시 내리기] 또는 **Ctrl + Alt + I** 로 화면을 내리고, 위쪽의 [아이리스 다시 열기] 또는 같은 단축키로 돌아오기 |
+| **잠시 내리기** | 설정 화면의 [잠시 내리기](눈으로도 누를 수 있음) 또는 **Ctrl + Alt + I** 로 화면을 내리고, 위쪽의 [아이리스 다시 열기]를 바라보거나 같은 단축키로 돌아오기 |
+| **다시 시작** | 설정 화면의 [다시 시작]을 바라보면 프로그램을 껐다 켬 (이상할 때 사용하시는 분이 직접) |
 
 화면 언어는 Windows 표시 언어를 따라갑니다 (표시 언어가 한국어면 한국어, 그 밖에는 영어).
 
@@ -81,7 +82,8 @@ The screen language follows the Windows display language: Korean if it is Korean
 | Talk | Open Optikey, return with a large [Menu] button |
 | Call bell | Chime plus a spoken message to call a caregiver (the messages can be changed) |
 | Rest | Lock the screen so looking at it presses nothing |
-| **Caregiver minimize** | Hide the screen with [Minimize] in Settings or **Ctrl + Alt + I**; bring it back with [Open Iris again] at the top or the same shortcut |
+| **Minimize** | Hide the screen with [Minimize] in Settings (also by looking at it) or **Ctrl + Alt + I**; come back by looking at [Open Iris again] at the top or with the same shortcut |
+| **Restart** | Look at [Restart] in Settings to close and reopen the program (the user can do it alone if something looks wrong) |
 
 **You need:** a Windows 10 or 11 PC and a **Tobii Eye Tracker 5** (a bar attached under the monitor that reads where you are looking), with Tobii Experience installed and calibrated for the user's eyes.
 
