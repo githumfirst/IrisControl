@@ -43,6 +43,8 @@
 5. "Installation complete!" → "Start it now? (Y/N)"에 **Y** (설치 안내는 영어로 나옵니다)
 
 설치하면 `C:\Program Files\IrisControl`, 바탕화면 바로가기, 이 프로그램 전용 서명 확인용 인증서가 생깁니다.
+
+**PC를 켜면 아이리스가 자동으로 실행됩니다** (1.2.5부터 기본 켜짐). 끄려면 설정 맨 위 "PC를 켤 때"의 체크를 풀고 [저장]을 누르세요.
 (다른 프로그램 위에 버튼을 띄우고 누르려면 Windows가 서명을 확인하기 때문입니다. 서명용 비밀 키는 만들자마자 지워서 다른 곳에 쓸 수 없습니다.)
 지우려면 같은 폴더의 `uninstall.cmd`를 실행하세요.
 
@@ -83,7 +85,7 @@ The screen language follows the Windows display language: Korean if it is Korean
 
 **You need:** a Windows 10 or 11 PC and a **Tobii Eye Tracker 5** (a bar attached under the monitor that reads where you are looking), with Tobii Experience installed and calibrated for the user's eyes.
 
-**Install:** unzip `IrisControl.zip` → double-click **`install.cmd`** → if "Windows protected your PC" appears, **[More info] → [Run anyway]** → **[Yes]** → "Installation complete!". To remove it, run `uninstall.cmd`.
+**Install:** unzip `IrisControl.zip` → double-click **`install.cmd`** → if "Windows protected your PC" appears, **[More info] → [Run anyway]** → **[Yes]** → "Installation complete!". To remove it, run `uninstall.cmd`. Iris **starts automatically when the PC starts** (on by default since 1.2.5); to turn this off, uncheck it at the top of Settings ("When the PC starts") and press [Save].
 
 **Terms:** **free for individuals and families**; organizations that charge their users for services (hospitals, nursing homes, etc.): 29,900 KRW per month per organization; non-profits or cases of real need: free on request. See [LICENSE-en.md](LICENSE-en.md).
 
