@@ -23,7 +23,7 @@
 | 호출 벨 | "딩동댕" + 말 읽어 주기로 보호자 부르기 (말은 가족이 바꿀 수 있음) |
 | 잠시 쉬기 | 화면을 봐도 아무것도 눌리지 않게 잠그기 |
 
-화면 언어는 Windows 언어를 따라갑니다 (한국어 Windows는 한국어, 그 밖에는 영어).
+화면 언어는 Windows 표시 언어를 따라갑니다 (표시 언어가 한국어면 한국어, 그 밖에는 영어).
 
 ## 준비물
 
@@ -64,7 +64,7 @@ WeListenToCustomer@gmail.com — 문제가 생기면 설정 화면의 [로그 �
 
 **Iris Eye Control** is a Windows program that lets people who cannot freely move their hands or body **use a PC on their own with their eyes**.
 Look at a large button on the screen for a moment, and it is pressed.
-The screen language follows Windows: Korean on Korean Windows, English otherwise.
+The screen language follows the Windows display language: Korean if it is Korean, English otherwise.
 
 **[Download IrisControl.zip (latest)](https://github.com/githumfirst/IrisControl/releases/latest/download/IrisControl.zip)**
 
