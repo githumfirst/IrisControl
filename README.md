@@ -18,8 +18,8 @@
 |---|---|
 | 유튜브 | 영상 고르기, 재생·멈춤, 소리 크게·작게, 검색 (건너뛸 수 있는 광고는 자동으로 넘김) |
 | 카카오톡 | 가족 대화방 열기, 자주 쓰는 말 보내기, 지난 대화 넘겨 보기 |
-| 자판 | 한글·영어·숫자·특수문자 자판 (화면 언어와 상관없이 모두 사용), 단어 예측(자주 쓰는 말, 초성으로 찾기: ㅁㅈ → 물 주세요) |
-| 지도 | 네이버 지도·부동산 열기, 확대·축소·이동·[가운데로] 버튼, 바라본 곳을 3배로 키워 정확히 누르기 |
+| 자판 | 한글·영어·숫자·특수문자 자판 (화면 언어와 상관없이 모두 사용), 단어 예측(자주 쓰는 말, 한 번 쓴 낱말, 초성으로 찾기: ㅁㅈ → 물 주세요, 자주 쓰는 낱말 사전) |
+| 지도 | 네이버 지도·부동산·PC 지도, 확대·축소 버튼, 넓은 이동 키(위·아래·왼쪽·오른쪽 조각 + 가운데 마름모 [가운데로]), 바라본 곳을 3배로 키워 정확히 누르기 |
 | 즐겨찾기 | 자주 가는 사이트·프로그램 열기, 글자 크기 조절, 위아래 넘기기 |
 | 의사소통 | 아이리스 톡(눈으로 쓴 글을 크게 보여 주고 소리로 읽어 줌) 또는 Optikey 고르기 |
 | 호출 벨 | "딩동댕" + 말 읽어 주기로 보호자 부르기 (말은 가족이 바꿀 수 있음) |
@@ -78,8 +78,8 @@ The screen language follows the Windows display language: Korean if it is Korean
 |---|---|
 | YouTube | Pick videos, play/pause, volume, search (skippable ads are skipped automatically) |
 | KakaoTalk | Open family chats, quick phrases, scroll through earlier messages |
-| Keyboard | Korean, English, number and symbol keyboards (all available whatever the screen language), word prediction |
-| Maps | Open map sites; zoom, move and [Center] buttons; a 3x magnifier for precise clicks |
+| Keyboard | Korean, English, number and symbol keyboards (all available whatever the screen language), word prediction (built-in phrases, words you have used, Korean initial-consonant search with a common-word list) |
+| Maps | Open map sites; zoom buttons; large move keys (four wedge keys around a diamond [Center] key); a 3x magnifier for precise clicks |
 | Favorites | Open favorite sites and programs, text size, scrolling |
 | Talk | Choose Iris Talk (shows what you type in large letters and reads it aloud) or Optikey |
 | Call bell | Chime plus a spoken message to call a caregiver (the messages can be changed) |

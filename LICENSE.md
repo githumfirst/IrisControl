@@ -39,6 +39,8 @@ Copyright (c) 2026 에듀크립트. All rights reserved.
 - Pretendard 글꼴: SIL Open Font License 1.1 (`app\Fonts\Pretendard-LICENSE.txt`)
 - Tobii Stream Engine: Tobii AB 의 사용 조건을 따릅니다.
 - Microsoft WebView2, .NET: Microsoft 의 사용 조건을 따릅니다.
+- 초성 찾기 낱말 사전: 국립국어원 「한국어 학습용 어휘 목록」(2003), 공공누리 제1유형(출처표시). 일부 낱말을 빼고 정리함 (`app\Keyboard\Words\words-ko.txt`)
+- 잠시 쉬기 기본 풍경 사진: Wikimedia Commons 자유 이용 사진 (저작자: `app\RestPhotos\CREDITS.txt`)
 
 ## 6. 문의
 

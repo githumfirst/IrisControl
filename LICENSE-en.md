@@ -40,6 +40,8 @@ Free users may pass the Program on, unmodified, to other individuals and familie
 - Pretendard font: SIL Open Font License 1.1 (`app\Fonts\Pretendard-LICENSE.txt`)
 - Tobii Stream Engine: subject to Tobii AB's terms.
 - Microsoft WebView2, .NET: subject to Microsoft's terms.
+- Korean word list for initial-consonant search: National Institute of Korean Language, "Korean Learner's Vocabulary List" (2003), KOGL Type 1 (attribution). Some words removed (`app\Keyboard\Words\words-ko.txt`)
+- Built-in rest landscape photos: free-licensed photos from Wikimedia Commons (credits in `app\RestPhotos\CREDITS.txt`)
 
 ## 6. Contact
 
