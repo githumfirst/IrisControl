@@ -19,11 +19,11 @@
 | 유튜브 | 영상 고르기, 재생·멈춤, 소리 크게·작게, 검색 (건너뛸 수 있는 광고는 자동으로 넘김) |
 | 카카오톡 | 가족 대화방 열기, 자주 쓰는 말 보내기, 지난 대화 넘겨 보기 |
 | 자판 | 한글·영어·숫자·특수문자 자판 (화면 언어와 상관없이 모두 사용), 단어 예측(자주 쓰는 말, 한 번 쓴 낱말, 초성으로 찾기: ㅁㅈ → 물 주세요, 자주 쓰는 낱말 사전) |
-| 지도 | 네이버 지도·부동산·PC 지도, 확대·축소 버튼, 넓은 이동 키(위·아래·왼쪽·오른쪽 조각 + 가운데 마름모 [가운데로]), 바라본 곳을 3배로 키워 정확히 누르기 |
+| 지도 | 네이버 지도·부동산·PC 지도, 확대·축소 버튼, 넓은 이동 키(위·아래·왼쪽·오른쪽 조각 + 가운데 마름모 [가운데로]), 바라본 곳을 3배로 키워 정확히 누르기, 장소를 쓰면 바로 그 위치로 이동 |
 | 즐겨찾기 | 자주 가는 사이트·프로그램 열기, 글자 크기 조절, 위아래 넘기기 |
 | 의사소통 | 아이리스 톡(눈으로 쓴 글을 크게 보여 주고 소리로 읽어 줌) 또는 Optikey 고르기. [메뉴로]로 돌아오면 Optikey는 저절로 꺼짐 |
 | 호출 벨 | "딩동댕" + 말 읽어 주기로 보호자 부르기 (말은 가족이 바꿀 수 있음) |
-| 잠시 쉬기 | 풍경 사진(또는 가족 사진)을 보며 쉬기, 화면을 봐도 아무것도 눌리지 않게 잠그기 |
+| 잠시 쉬기 | 풍경 사진(또는 가족 사진)을 보며 쉬기, 화면을 봐도 아무것도 눌리지 않게 잠그기, 사진을 볼 때는 시선 점을 숨기고 버튼을 투명하게 |
 | **잠시 내리기** | 설정 화면의 [잠시 내리기](눈으로도 누를 수 있음) 또는 **Ctrl + Alt + I** 로 화면을 내리고, 위쪽의 [아이리스 다시 열기]를 바라보거나 같은 단축키로 돌아오기 |
 | **다시 시작** | 설정 화면의 [다시 시작]을 바라보면 프로그램을 껐다 켬 (이상할 때 사용하시는 분이 직접) |
 
@@ -79,11 +79,11 @@ The screen language follows the Windows display language: Korean if it is Korean
 | YouTube | Pick videos, play/pause, volume, search (skippable ads are skipped automatically) |
 | KakaoTalk | Open family chats, quick phrases, scroll through earlier messages |
 | Keyboard | Korean, English, number and symbol keyboards (all available whatever the screen language), word prediction (built-in phrases, words you have used, Korean initial-consonant search with a common-word list) |
-| Maps | Open map sites; zoom buttons; large move keys (four wedge keys around a diamond [Center] key); a 3x magnifier for precise clicks |
+| Maps | Open map sites; zoom buttons; large move keys (four wedge keys around a diamond [Center] key); a 3x magnifier for precise clicks; type a place to go straight there (Naver maps) |
 | Favorites | Open favorite sites and programs, text size, scrolling |
 | Talk | Choose Iris Talk (shows what you type in large letters and reads it aloud) or Optikey, which closes by itself when you return |
 | Call bell | Chime plus a spoken message to call a caregiver (the messages can be changed) |
-| Rest | Rest while viewing landscape (or family) photos; looking at the screen presses nothing |
+| Rest | Rest while viewing landscape (or family) photos; looking at the screen presses nothing; the gaze dot is hidden while you look at the photo |
 | **Minimize** | Hide the screen with [Minimize] in Settings (also by looking at it) or **Ctrl + Alt + I**; come back by looking at [Open Iris again] at the top or with the same shortcut |
 | **Restart** | Look at [Restart] in Settings to close and reopen the program (the user can do it alone if something looks wrong) |
 
