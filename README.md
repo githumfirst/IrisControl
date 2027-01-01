@@ -18,7 +18,8 @@
 |---|---|
 | 유튜브 | 영상·쇼츠 고르기, 재생·멈춤, 소리 크게·작게, 검색 (건너뛸 수 있는 광고는 자동으로 넘김) |
 | 카카오톡 | 가족 대화방 열기, 자주 쓰는 말 보내기, 지난 대화 넘겨 보기 |
-| 자판 | 한글·영어·숫자·특수문자 자판 (화면 언어와 상관없이 모두 사용), 단어 예측(자주 쓰는 말, 한 번 쓴 낱말, 초성으로 찾기: ㅁㅈ → 물 주세요, 자주 쓰는 낱말 사전) |
+| 자판 | 한글·영어·숫자·특수문자 자판 (화면 언어와 상관없이 모두 사용), 단어 예측(자주 쓰는 말, 한 번 쓴 낱말, 초성으로 찾기: ㅁㅈ → 물 주세요, 자주 쓰는 낱말 사전). 바라보기 어려운 가장자리·구석 키는 1.5배 크게, 단어 예측 줄은 맨 아래에 띄워서 |
+| 날짜·시각 | 어느 화면에서나 년·월·일·요일과 시각이 보임 |
 | 지도 | 네이버 지도·부동산·PC 지도, 확대·축소 버튼, 넓은 이동 키(위·아래·왼쪽·오른쪽 조각 + 가운데 마름모 [가운데로]), 바라본 곳을 3배로 키워 정확히 누르기, 장소를 쓰면 바로 그 위치로 이동 |
 | 즐겨찾기 | 자주 가는 사이트·프로그램 열기, 글자 크기 조절, 위아래 넘기기 |
 | 의사소통 | 아이리스 톡(눈으로 쓴 글을 크게 보여 주고 소리로 읽어 줌) 또는 Optikey 고르기. [메뉴로]로 돌아오면 Optikey는 저절로 꺼짐 |
@@ -78,7 +79,8 @@ The screen language follows the Windows display language: Korean if it is Korean
 |---|---|
 | YouTube | Pick videos and Shorts, play/pause, volume, search (skippable ads are skipped automatically) |
 | KakaoTalk | Open family chats, quick phrases, scroll through earlier messages |
-| Keyboard | Korean, English, number and symbol keyboards (all available whatever the screen language), word prediction (built-in phrases, words you have used, Korean initial-consonant search with a common-word list) |
+| Keyboard | Korean, English, number and symbol keyboards (all available whatever the screen language), word prediction (built-in phrases, words you have used, Korean initial-consonant search with a common-word list); keys at the edges and corners are 1.5x larger, and the prediction row sits apart at the bottom |
+| Date and time | Always shown on every Iris screen |
 | Maps | Open map sites; zoom buttons; large move keys (four wedge keys around a diamond [Center] key); a 3x magnifier for precise clicks; type a place to go straight there (Naver maps) |
 | Favorites | Open favorite sites and programs, text size, scrolling |
 | Talk | Choose Iris Talk (shows what you type in large letters and reads it aloud) or Optikey, which closes by itself when you return |
